@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* White Fever - light beige background */
+    --background: 36 57% 95%;
+    /* Manganese Black - dark navy text */
+    --foreground: 216 40% 21%;
+
+    --card: 36 57% 97%;
+    --card-foreground: 216 40% 21%;
+
+    --popover: 36 57% 97%;
+    --popover-foreground: 216 40% 21%;
+
+    /* Manganese Black - dark navy for primary */
+    --primary: 216 40% 21%;
+    /* White Fever for primary text */
+    --primary-foreground: 36 57% 95%;
+
+    /* Cloudy Sky - light blue-gray */
+    --secondary: 194 20% 81%;
+    --secondary-foreground: 216 40% 21%;
+
+    /* Lighter variation of Cloudy Sky */
+    --muted: 194 20% 88%;
+    --muted-foreground: 216 30% 35%;
+
+    /* Yolk Yellow - golden yellow accent */
+    --accent: 41 67% 60%;
+    --accent-foreground: 216 40% 21%;
+
+    /* Edocha - rusty red for destructive */
+    --destructive: 8 56% 43%;
+    --destructive-foreground: 36 57% 95%;
+
+    --border: 194 20% 75%;
+    --input: 194 20% 85%;
+    --ring: 216 40% 21%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 36 57% 97%;
+    --sidebar-foreground: 216 40% 21%;
+    --sidebar-primary: 216 40% 21%;
+    --sidebar-primary-foreground: 36 57% 95%;
+    --sidebar-accent: 194 20% 88%;
+    --sidebar-accent-foreground: 216 40% 21%;
+    --sidebar-border: 194 20% 75%;
+    --sidebar-ring: 41 67% 60%;
+  }
+
+  .dark {
+    /* Manganese Black - dark navy background */
+    --background: 216 40% 21%;
+    /* White Fever for text */
+    --foreground: 36 57% 95%;
+
+    --card: 216 40% 25%;
+    --card-foreground: 36 57% 95%;
+
+    --popover: 216 40% 25%;
+    --popover-foreground: 36 57% 95%;
+
+    /* Yolk Yellow - golden yellow for primary in dark mode */
+    --primary: 41 67% 60%;
+    --primary-foreground: 216 40% 21%;
+
+    /* Corsair - teal for secondary */
+    --secondary: 195 61% 26%;
+    --secondary-foreground: 36 57% 95%;
+
+    --muted: 195 40% 30%;
+    --muted-foreground: 194 20% 75%;
+
+    /* Edocha - rusty red for accent in dark mode */
+    --accent: 8 56% 43%;
+    --accent-foreground: 36 57% 95%;
+
+    --destructive: 8 56% 50%;
+    --destructive-foreground: 36 57% 95%;
+
+    --border: 195 40% 30%;
+    --input: 195 40% 30%;
+    --ring: 41 67% 60%;
+    
+    --sidebar-background: 216 40% 18%;
+    --sidebar-foreground: 36 57% 95%;
+    --sidebar-primary: 41 67% 60%;
+    --sidebar-primary-foreground: 216 40% 21%;
+    --sidebar-accent: 195 61% 26%;
+    --sidebar-accent-foreground: 36 57% 95%;
+    --sidebar-border: 195 40% 30%;
+    --sidebar-ring: 41 67% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
